@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wiki-cqau8a.originmovement.co.nz/sitemap.xml
